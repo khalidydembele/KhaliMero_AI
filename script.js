@@ -1,5 +1,5 @@
 // --- CONFIGURATION GROQ & IDENTITÉ ---
-const GROQ_API_KEY = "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"; 
+const GROQ_API_KEY = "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"; 
 
 const MODELES_TEXTE = [
     "qwen/qwen3.8-27b",
